@@ -22,8 +22,7 @@ program
 
 program
   .command("sync")
-  .option("--source <source>", "cache|self|bot|all", "cache")
-  .option("--full", "ignore incremental cursor")
+  .option("--source <source>", "cache", "cache")
   .action((opts) => runSync(opts));
 
 program.command("search <query>").action((query) => runSearch(query));

@@ -6,9 +6,9 @@ import { dumpCache } from "../sources/cache/dump.js";
 import { parseReduxStates } from "../sources/cache/parse.js";
 import { syncFromParsedCache } from "../sources/cache/sync.js";
 
-export async function runSync(opts: { source: string; full?: boolean }): Promise<void> {
-  if (opts.source !== "cache" && opts.source !== "all") {
-    console.error(`--source ${opts.source} is not implemented yet (Phase 1 covers cache only)`);
+export async function runSync(opts: { source: string }): Promise<void> {
+  if (opts.source !== "cache") {
+    console.error(`--source must be one of: cache (got: ${opts.source})`);
     process.exitCode = 1;
     return;
   }
