@@ -7,7 +7,7 @@
   },
   "type": "module",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && cp src/store/schema.sql dist/store/schema.sql",
     "test": "vitest run",
     "dev": "tsx src/cli/index.ts"
   },
