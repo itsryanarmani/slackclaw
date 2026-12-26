@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/github/license/pooriaarab/slackclaw" alt="License"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/itsryanarmani/slackclaw" alt="License"></a>
   <img src="https://img.shields.io/badge/node-22%2B-339933" alt="Node 22+">
   <img src="https://img.shields.io/badge/storage-SQLite-003B57" alt="SQLite">
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey" alt="Platform">
@@ -27,7 +27,7 @@ Most Slack archivers assume you're a workspace admin with a bot token to hand ou
 
 ## Not yet included
 
-Actively being built. See the [design spec](./docs/superpowers/specs/2026-07-09-slackclaw-v1-design.md) and [issues](https://github.com/pooriaarab/slackclaw/issues) for what's next:
+Actively being built. See the [design spec](./docs/superpowers/specs/2026-07-09-slackclaw-v1-design.md) and [issues](https://github.com/itsryanarmani/slackclaw/issues) for what's next:
 
 - Self-session (browser-token) sync, for full history beyond what's locally cached
 - Bot-token sync and live tailing, for team/shared-workspace archiving
@@ -45,7 +45,7 @@ If one of those gaps matters to your workflow, open an issue.
 ## Install
 
 ```bash
-git clone https://github.com/pooriaarab/slackclaw.git
+git clone https://github.com/itsryanarmani/slackclaw.git
 cd slackclaw
 npm install
 ```
